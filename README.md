@@ -50,3 +50,20 @@ https://huggingface.co/datasets/cornell-movie-review-data/rotten_tomatoes
 Machine Learning Final Project  
 NTUST CSIE  
 Fall 2026
+## How to Run
+
+### 1. Install dependencies
+
+```bash
+python -m pip install -r requirements.txt
+```
+
+### 2. Start Jupyter Notebook
+
+```bash
+jupyter notebook
+```
+
+### 3. Run the experiment
+
+Open `sentiment_analysis.ipynb` and run all cells in order.
